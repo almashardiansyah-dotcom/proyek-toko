@@ -19,3 +19,7 @@ Ini adalah proyek website toko pertama saya untuk belajar HTML dan Git, akan ter
 - Menghubungkan beberapa halaman HTML
 - Mencatat perubahan dengan Git
 - Mengirim kode ke GitHub
+
+## Alamat Website
+
+- https://almashardiansyah-dotcom.github.io/proyek-toko
