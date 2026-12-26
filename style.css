@@ -33,3 +33,13 @@ section {
     margin: 0 auto;
     
 }
+.info {
+    color:blue;
+}
+.penting {
+    color: crimson;
+}
+
+.besar {
+    font-size: 1.25rem;
+}
