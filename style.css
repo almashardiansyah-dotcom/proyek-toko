@@ -22,7 +22,21 @@ h1 {
     text-align: center;
     font-size: 2.5rem;
 }
-
+table{ 
+    border: 3px solid black;
+    color: black;
+    table-layout: fixed;
+}
+td {
+    border: 2px solid black;
+}
+th {
+    border: 3px solid black
+}
+tr {
+    color: black;
+    border: 3px solid black;
+}
 a {
     color:aquamarine
 }
@@ -41,5 +55,20 @@ section {
 }
 
 .besar {
+    font-size: 1.25rem;
+}
+nav a:hover {
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: gray;
+}
+input:focus, textarea:focus {
+    border: 2px solid black;
+}
+section a {
+    color: black;
+}
+h2 + p {
     font-size: 1.25rem;
 }
